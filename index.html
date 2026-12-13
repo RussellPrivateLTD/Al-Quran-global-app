@@ -1,0 +1,1209 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al-Quran Sharif — 100% Ad-Free & Offline Quran, Tafsir & Hifz App | Rasel Private Ltd</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter, Hind Siliguri (Bengali), Noto Sans Devanagari (Hindi), Amiri & Noto Nastaliq Urdu -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Hind+Siliguri:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', '"Hind Siliguri"', '"Noto Sans Devanagari"', 'sans-serif'],
+                        arabic: ['Amiri', 'serif'],
+                        urdu: ['"Noto Nastaliq Urdu"', 'Amiri', 'serif'],
+                    },
+                    colors: {
+                        emeraldDeep: '#0B4635',
+                        emeraldRich: '#115E47',
+                        creamBg: '#FAF8F2',
+                        goldAccent: '#D9A74A',
+                        goldSoft: '#F3E5C3',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .islamic-pattern {
+            background-color: #0B4635;
+            background-image: radial-gradient(rgba(217, 167, 74, 0.12) 1px, transparent 1px),
+                              radial-gradient(rgba(255, 255, 255, 0.05) 1px, #0B4635 1px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+        [dir="rtl"] .urdu-text {
+            line-height: 2.1;
+        }
+    </style>
+</head>
+<body class="bg-creamBg text-stone-800 font-sans antialiased selection:bg-emeraldDeep selection:text-white">
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-creamBg/95 backdrop-blur-md border-b border-stone-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2">
+            <!-- Brand Logo -->
+            <a href="#" class="flex items-center gap-2.5 group shrink-0">
+                <div class="w-10 h-10 rounded-xl bg-emeraldDeep text-goldAccent flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                    <i class="fa-solid fa-book-quran text-xl"></i>
+                </div>
+                <div>
+                    <span class="font-bold text-base sm:text-lg text-emeraldDeep block leading-none">Al-Quran Sharif</span>
+                    <span class="text-[11px] text-stone-500 font-medium">100% Ad-Free • Offline</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden lg:flex items-center gap-6 text-sm font-medium text-stone-600">
+                <a href="#mission" data-i18n="nav_mission" class="hover:text-emeraldDeep transition-colors">Our Purpose</a>
+                <a href="#screenshots" data-i18n="nav_screens" class="hover:text-emeraldDeep transition-colors">Screenshots</a>
+                <a href="#how-to-use" data-i18n="nav_guide" class="hover:text-emeraldDeep transition-colors">How to Use</a>
+                <a href="#security" data-i18n="nav_security" class="hover:text-emeraldDeep transition-colors text-emerald-700 font-semibold">
+                    <i class="fa-solid fa-shield-halved mr-1"></i>VirusTotal
+                </a>
+                <a href="#privacy" data-i18n="nav_privacy" class="hover:text-emeraldDeep transition-colors">Privacy Policy</a>
+            </nav>
+
+            <!-- Language Switcher & Download CTA -->
+            <div class="flex items-center gap-2">
+                <!-- Language Selector Dropdown -->
+                <div class="relative">
+                    <label for="langSwitcher" class="sr-only">Select Language</label>
+                    <select id="langSwitcher" onchange="changeLanguage(this.value)"
+                            class="bg-white border border-stone-300 hover:border-emeraldDeep text-stone-800 text-xs sm:text-sm font-semibold rounded-xl px-2.5 sm:px-3 py-2 focus:outline-none focus:ring-2 focus:ring-emeraldDeep cursor-pointer">
+                        <option value="en" selected>🌐 English</option>
+                        <option value="bn">🇧🇩 বাংলা (Bengali)</option>
+                        <option value="hi">🇮🇳 हिन्दी (Hindi)</option>
+                        <option value="ar">🇸🇦 العربية (Arabic)</option>
+                        <option value="ur">🇵🇰 اردو (Urdu)</option>
+                    </select>
+                </div>
+
+                <a href="#download" class="bg-emeraldDeep hover:bg-emeraldRich text-white text-xs sm:text-sm font-semibold px-3.5 sm:px-4 py-2.5 rounded-xl shadow-sm transition-all flex items-center gap-1.5 shrink-0">
+                    <i class="fa-brands fa-github text-base"></i>
+                    <span data-i18n="nav_download">Download</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="islamic-pattern text-white relative overflow-hidden py-14 sm:py-20">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Text Content -->
+                <div class="lg:col-span-7 text-center lg:text-start">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-goldAccent text-xs sm:text-sm font-medium mb-5">
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span data-i18n="hero_badge">100% Ad-Free • Works Offline • Audio Download Optional</span>
+                    </div>
+
+                    <p data-i18n="hero_salam" class="text-goldAccent font-medium text-lg mb-2">Assalamu Alaikum Warahmatullah</p>
+                    <h1 data-i18n="hero_title" class="text-3xl sm:text-5xl font-bold tracking-tight leading-tight mb-5">
+                        Read, Reflect & Memorize the Holy Quran Without Distractions
+                    </h1>
+                    
+                    <p data-i18n="hero_desc" class="text-stone-200 text-base sm:text-lg leading-relaxed mb-7 max-w-2xl mx-auto lg:mx-0">
+                        Built for Muslims in Bangladesh and across the globe. Complete 114 Surahs, authentic Tafsir, daily goals, and Hifz tracker work completely offline—internet is only needed if you choose to download audio recitations.
+                    </p>
+
+                    <!-- Primary Action Buttons -->
+                    <div id="download" class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="https://github.com/RussellPrivateLTD/Al-Quran-global/releases" target="_blank" rel="noopener noreferrer" 
+                           class="w-full sm:w-auto bg-goldAccent hover:bg-amber-400 text-emeraldDeep font-bold text-base px-7 py-4 rounded-2xl shadow-lg shadow-black/20 transition-all transform hover:-translate-y-0.5 flex items-center justify-center gap-3">
+                            <i class="fa-brands fa-github text-2xl"></i>
+                            <div class="text-start">
+                                <span data-i18n="btn_github_sub" class="block text-xs font-semibold uppercase tracking-wider opacity-80">Official GitHub Release</span>
+                                <span data-i18n="btn_github_main" class="block text-base leading-tight">Download App (APK)</span>
+                            </div>
+                        </a>
+
+                        <a href="#security" 
+                           class="w-full sm:w-auto bg-white/10 hover:bg-white/20 border border-white/20 text-white font-medium text-base px-6 py-4 rounded-2xl transition-all flex items-center justify-center gap-2.5">
+                            <i class="fa-solid fa-shield-virus text-emerald-300 text-lg"></i>
+                            <span data-i18n="btn_vt">Scan on VirusTotal</span>
+                        </a>
+                    </div>
+
+                    <!-- Direct GitHub Link Copy Box -->
+                    <div class="mt-6 max-w-xl mx-auto lg:mx-0 bg-black/25 border border-white/10 rounded-xl p-2.5 flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2 overflow-hidden px-2">
+                            <i class="fa-solid fa-link text-goldAccent text-sm shrink-0"></i>
+                            <code id="githubUrlText" dir="ltr" class="text-xs sm:text-sm text-stone-200 truncate">https://github.com/RussellPrivateLTD/Al-Quran-global/releases</code>
+                        </div>
+                        <button onclick="copyLink('githubUrlText')" class="shrink-0 bg-white/15 hover:bg-white/25 text-white text-xs font-medium px-3 py-1.5 rounded-lg transition-colors cursor-pointer">
+                            <i class="fa-regular fa-copy mr-1"></i> <span data-i18n="btn_copy">Copy Link</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Hero Phone Showcase (From Screenshot 7023.jpg) -->
+                <div class="lg:col-span-5 flex justify-center" dir="ltr">
+                    <div class="w-[295px] sm:w-[315px] bg-creamBg text-stone-800 rounded-[2.5rem] p-3 shadow-2xl border-[6px] border-stone-800 relative">
+                        <div class="w-28 h-4 bg-stone-800 rounded-b-xl mx-auto mb-2"></div>
+                        <div class="space-y-3 overflow-hidden rounded-2xl">
+                            <div class="bg-emeraldDeep text-white p-4 rounded-2xl relative overflow-hidden">
+                                <div class="flex justify-between items-center text-[10px] mb-3">
+                                    <span class="bg-white/15 px-2 py-0.5 rounded-full text-goldAccent flex items-center gap-1">
+                                        <i class="fa-solid fa-circle-check"></i> 100% Offline Text & Tafsir
+                                    </span>
+                                    <span class="bg-white/15 px-2 py-0.5 rounded-full">文A English</span>
+                                </div>
+                                <p class="text-goldAccent text-xs">Assalamu Alaikum</p>
+                                <h3 class="text-lg font-bold leading-tight">Al-Quran Sharif</h3>
+                                <p class="text-[11px] text-stone-200 mb-3">Read, Listen, Reflect & Memorize</p>
+                                <div class="bg-black/25 p-2.5 rounded-xl flex items-center justify-between">
+                                    <div>
+                                        <span class="text-[10px] text-goldAccent block"><i class="fa-solid fa-book-open mr-1"></i>Continue Reading</span>
+                                        <span class="text-xs font-semibold">Al-Faatiha • Ayah 1</span>
+                                    </div>
+                                    <span class="bg-goldAccent text-emeraldDeep text-xs font-bold px-3 py-1.5 rounded-lg">▶ Resume</span>
+                                </div>
+                            </div>
+
+                            <div class="bg-white p-3 rounded-2xl shadow-sm border border-stone-100 flex items-center justify-between">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-full border-4 border-stone-200 border-t-emeraldDeep flex items-center justify-center text-[11px] font-bold text-emeraldDeep">5%</div>
+                                    <div>
+                                        <h4 class="text-xs font-bold text-stone-800">Daily Reading Goal</h4>
+                                        <p class="text-[11px] text-stone-500">1 / 20 Ayahs today</p>
+                                    </div>
+                                </div>
+                                <span class="bg-goldSoft text-amber-900 text-[10px] font-semibold px-2 py-1 rounded-full">🔥 1-day streak</span>
+                            </div>
+
+                            <div class="bg-white p-3 rounded-2xl border border-stone-100 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-lg bg-emerald-50 border border-emerald-200 text-emeraldDeep flex items-center justify-center text-xs font-bold">1</div>
+                                    <div>
+                                        <h5 class="text-xs font-bold text-stone-800 flex items-center gap-1">Al-Faatiha <i class="fa-solid fa-circle-check text-emeraldDeep text-[10px]"></i></h5>
+                                        <p class="text-[10px] text-stone-400">The Opening • Meccan</p>
+                                    </div>
+                                </div>
+                                <span class="font-arabic text-base font-bold text-emeraldDeep">سُورَةُ الْفَاتِحَةِ</span>
+                            </div>
+
+                            <div class="bg-white pt-2 pb-1 px-2 rounded-xl border-t border-stone-100 flex justify-around text-[10px] text-stone-500">
+                                <div class="text-emeraldDeep font-bold bg-goldSoft/60 px-2.5 py-1 rounded-lg text-center"><i class="fa-solid fa-book-open block text-xs"></i> Quran</div>
+                                <div class="py-1 text-center"><i class="fa-solid fa-brain block text-xs"></i> Hifz</div>
+                                <div class="py-1 text-center"><i class="fa-solid fa-headphones block text-xs"></i> Goals</div>
+                                <div class="py-1 text-center"><i class="fa-solid fa-gear block text-xs"></i> Settings</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer's Sincere Story & Why 100% Ad-Free Section -->
+    <section id="mission" class="py-16 bg-white border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-creamBg border border-amber-300/60 rounded-3xl p-6 sm:p-10 shadow-sm relative overflow-hidden">
+                <div class="flex items-center gap-2 text-emeraldDeep font-bold text-xs sm:text-sm uppercase tracking-wider mb-3">
+                    <i class="fa-solid fa-heart text-rose-600"></i>
+                    <span data-i18n="mission_badge">Why We Built This App 100% Ad-Free (Sadaqah Jariyah)</span>
+                </div>
+
+                <h2 data-i18n="mission_title" class="text-2xl sm:text-3xl font-bold text-stone-900 mb-5">
+                    Protecting the Sanctity of Worship & Seeking Allah's Forgiveness
+                </h2>
+
+                <div class="space-y-4 text-stone-700 text-base sm:text-lg leading-relaxed urdu-text">
+                    <p data-i18n="mission_p1">
+                        When we looked at most Quran apps available on the Play Store, we noticed they are filled with advertisements. Often, inappropriate or indecent ads suddenly pop up while someone is reciting the Holy Quran or preparing for Salah—which can disturb focus and violate the sanctity of worship.
+                    </p>
+                    <p data-i18n="mission_p2">
+                        With that concern in mind, we decided to build a complete, clean, and distraction-free <strong>Al-Quran Sharif</strong> application so that people in Bangladesh as well as brothers and sisters from countries around the world can recite, understand, and memorize the Quran with complete peace of mind.
+                    </p>
+                    <div class="bg-emeraldDeep text-white p-5 sm:p-6 rounded-2xl border-l-4 border-goldAccent">
+                        <p data-i18n="mission_dua" class="text-stone-100 text-base sm:text-lg leading-relaxed">
+                            <i class="fa-solid fa-hands-praying text-goldAccent mr-2"></i>
+                            "We deliberately kept this app 100% free of advertisements for the long term. Our sincere hope and prayer is that as long as you continue reading the Holy Quran through this app, Almighty Allah (SWT) will accept it as a continuous charity (Sadaqah Jariyah) and forgive our minor sins. Please keep us in your prayers."
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Offline vs Online Clarification Box -->
+                <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-stone-200/80">
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-stone-200/70">
+                        <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emeraldDeep flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-plane-slash"></i>
+                        </div>
+                        <div>
+                            <h4 data-i18n="offline_title" class="font-bold text-stone-900 text-sm sm:text-base">Works Completely Offline</h4>
+                            <p data-i18n="offline_desc" class="text-xs sm:text-sm text-stone-600 mt-0.5">All 114 Surahs, Arabic text, translations, Tafsir, and Hifz tracking work 100% offline without internet.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start gap-3 bg-white p-4 rounded-2xl border border-stone-200/70">
+                        <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0">
+                            <i class="fa-solid fa-cloud-arrow-down"></i>
+                        </div>
+                        <div>
+                            <h4 data-i18n="audio_title" class="font-bold text-stone-900 text-sm sm:text-base">Internet Only for Audio Download</h4>
+                            <p data-i18n="audio_desc" class="text-xs sm:text-sm text-stone-600 mt-0.5">An internet connection is only needed when downloading the app or downloading Tilawat (audio recitations).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VirusTotal Security & Verification Section -->
+    <section id="security" class="py-14 bg-creamBg border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white border-2 border-emerald-600/25 rounded-3xl p-6 sm:p-10 shadow-sm">
+                <div class="flex flex-col md:flex-row items-start md:items-center gap-6">
+                    <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-emeraldDeep text-white flex items-center justify-center shrink-0 shadow-md">
+                        <i class="fa-solid fa-shield-halved text-3xl sm:text-4xl text-goldAccent"></i>
+                    </div>
+
+                    <div class="flex-1">
+                        <div class="inline-flex items-center gap-2 bg-emerald-100 text-emeraldDeep text-xs font-bold px-3 py-1 rounded-full mb-2">
+                            <i class="fa-solid fa-magnifying-glass"></i> <span data-i18n="vt_badge">VirusTotal Scan Option</span>
+                        </div>
+                        <h2 data-i18n="vt_title" class="text-xl sm:text-2xl font-bold text-stone-900 mb-3">
+                            Scan with VirusTotal If You Have Any Doubt
+                        </h2>
+                        <p data-i18n="vt_quote" class="text-stone-800 text-base sm:text-lg leading-relaxed mb-4 bg-emerald-50/70 p-4 rounded-2xl border border-emerald-200/70 font-medium">
+                            "If you have any doubt about any app, you can scan it with VirusTotal. If you have any doubt, you can also scan our Quran Sharif app using VirusTotal."
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-3">
+                            <a href="https://www.virustotal.com/gui/home/url" target="_blank" rel="noopener noreferrer"
+                               class="bg-emeraldDeep hover:bg-emeraldRich text-white font-semibold text-sm sm:text-base px-5 py-3 rounded-xl shadow-sm transition-all flex items-center gap-2">
+                                <i class="fa-solid fa-magnifying-glass-chart text-goldAccent"></i>
+                                <span data-i18n="vt_btn_open">Open VirusTotal Scanner</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs opacity-75"></i>
+                            </a>
+
+                            <button onclick="copyLink('githubUrlText')"
+                                    class="bg-creamBg hover:bg-stone-200 text-stone-800 border border-stone-300 font-medium text-sm px-4 py-3 rounded-xl transition-colors flex items-center gap-2 cursor-pointer">
+                                <i class="fa-regular fa-copy text-emeraldDeep"></i>
+                                <span data-i18n="vt_btn_copy">Copy App Link to Scan</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- App Screenshots Showcase Section -->
+    <section id="screenshots" class="py-16 sm:py-20 bg-white border-b border-stone-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span data-i18n="ss_badge" class="text-emeraldDeep font-bold text-sm uppercase tracking-wider">App Interface Preview</span>
+                <h2 data-i18n="ss_title" class="text-2xl sm:text-4xl font-bold text-stone-900 mt-1 mb-3">Inside Al-Quran Sharif App</h2>
+                <p data-i18n="ss_desc" class="text-stone-600 text-sm sm:text-base">
+                    Explore the actual app screens featuring eye-comfort themes, offline Tafsir, Hifz memorization tracker, and multi-language settings. Tap any screen to enlarge.
+                </p>
+            </div>
+
+            <!-- Screenshots Grid (All 5 Uploaded Screenshots) -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6" dir="ltr">
+                
+                <!-- Screen 1: Home & Daily Goal (7023.jpg) -->
+                <div onclick="openModal(0)" class="group bg-creamBg rounded-3xl p-3 shadow-sm hover:shadow-xl border border-stone-200 hover:border-emeraldDeep transition-all cursor-pointer flex flex-col">
+                    <div class="bg-white rounded-2xl p-3 flex-1 border border-stone-200/80 space-y-2.5 text-left">
+                        <div class="bg-emeraldDeep text-white p-3 rounded-xl">
+                            <span class="text-[9px] bg-white/15 px-2 py-0.5 rounded-full text-goldAccent">100% Offline Text & Tafsir</span>
+                            <h4 class="font-bold text-sm mt-1">Al-Quran Sharif</h4>
+                            <div class="mt-2 bg-black/25 p-2 rounded-lg flex justify-between items-center">
+                                <span class="text-[10px]">Al-Faatiha • Ayah 1</span>
+                                <span class="bg-goldAccent text-emeraldDeep text-[9px] font-bold px-2 py-0.5 rounded">Resume</span>
+                            </div>
+                        </div>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100 flex items-center justify-between">
+                            <div>
+                                <p class="text-[11px] font-bold">Daily Reading Goal</p>
+                                <p class="text-[10px] text-stone-500">1 / 20 Ayahs today</p>
+                            </div>
+                            <span class="text-[10px] bg-goldSoft px-2 py-0.5 rounded-full font-semibold">5%</span>
+                        </div>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100 flex justify-between items-center">
+                            <div>
+                                <p class="text-[11px] font-bold">1. Al-Faatiha</p>
+                                <p class="text-[9px] text-stone-400">The Opening • Meccan</p>
+                            </div>
+                            <span class="font-arabic text-sm text-emeraldDeep font-bold">سُورَةُ الْفَاتِحَةِ</span>
+                        </div>
+                    </div>
+                    <div class="pt-3 px-1 text-center">
+                        <h3 data-i18n="sc1_title" class="font-bold text-sm text-stone-900 group-hover:text-emeraldDeep">Home & Daily Goal</h3>
+                        <p data-i18n="sc1_sub" class="text-xs text-stone-500 mt-0.5">Resume reading & streaks</p>
+                    </div>
+                </div>
+
+                <!-- Screen 2: Surah Reading & Tafsir Mode (7024.jpg) -->
+                <div onclick="openModal(1)" class="group bg-creamBg rounded-3xl p-3 shadow-sm hover:shadow-xl border border-stone-200 hover:border-emeraldDeep transition-all cursor-pointer flex flex-col">
+                    <div class="bg-white rounded-2xl p-3 flex-1 border border-stone-200/80 space-y-2.5 text-left">
+                        <div class="flex justify-between items-center border-b border-stone-200 pb-2">
+                            <div>
+                                <h4 class="font-bold text-xs text-stone-900">Al-Faatiha</h4>
+                                <p class="text-[9px] text-stone-500">The Opening • 7 Ayahs</p>
+                            </div>
+                            <span class="font-arabic text-sm text-emeraldDeep font-bold">سُورَةُ الْفَاتِحَةِ</span>
+                        </div>
+                        <div class="flex flex-wrap gap-1 text-[9px]">
+                            <span class="bg-creamBg border border-stone-300 px-2 py-0.5 rounded-md">Recitation Only</span>
+                            <span class="bg-goldSoft text-amber-950 font-semibold px-2 py-0.5 rounded-md">With Translation & Tafsir</span>
+                        </div>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100 space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="bg-emerald-100 text-emeraldDeep text-[9px] font-bold px-1.5 py-0.5 rounded">1:1</span>
+                                <span class="text-[9px] text-emeraldDeep"><i class="fa-solid fa-play"></i> Listen</span>
+                            </div>
+                            <p class="font-arabic text-right text-base text-stone-900 leading-loose">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+                            <p class="text-[10px] text-stone-600 leading-snug">In the name of Allah, the Entirely Merciful, the Especially Merciful.</p>
+                            <div class="bg-white text-[9px] text-stone-700 px-2 py-1 rounded flex justify-between">
+                                <span>Tafsir (Commentary)</span>
+                                <span>⌄</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 px-1 text-center">
+                        <h3 data-i18n="sc2_title" class="font-bold text-sm text-stone-900 group-hover:text-emeraldDeep">Recitation & Tafsir</h3>
+                        <p data-i18n="sc2_sub" class="text-xs text-stone-500 mt-0.5">Translation, Audio & Memory Test</p>
+                    </div>
+                </div>
+
+                <!-- Screen 3: Hifz Memorization Tracker (7027.jpg) -->
+                <div onclick="openModal(2)" class="group bg-creamBg rounded-3xl p-3 shadow-sm hover:shadow-xl border border-stone-200 hover:border-emeraldDeep transition-all cursor-pointer flex flex-col">
+                    <div class="bg-white rounded-2xl p-3 flex-1 border border-stone-200/80 space-y-2.5 text-left">
+                        <div>
+                            <h4 class="font-bold text-xs text-stone-900">Hifz Memorization Tracker</h4>
+                            <p class="text-[9px] text-stone-500">Track verses memorized & recall</p>
+                        </div>
+                        <div class="bg-emerald-100/80 p-2.5 rounded-xl flex justify-between text-emeraldDeep">
+                            <div>
+                                <span class="text-base font-bold block leading-none">0</span>
+                                <span class="text-[8px]">Ayahs / 6236</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-base font-bold block leading-none">0</span>
+                                <span class="text-[8px]">Surahs / 114</span>
+                            </div>
+                        </div>
+                        <div class="flex gap-1 text-[9px]">
+                            <span class="bg-goldSoft font-bold px-2 py-0.5 rounded-full">Juz Amma (78-114)</span>
+                            <span class="bg-creamBg border border-stone-200 px-2 py-0.5 rounded-full">All Surahs</span>
+                        </div>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100 space-y-2">
+                            <div class="flex justify-between items-center">
+                                <span class="text-[11px] font-bold">78. An-Naba</span>
+                                <span class="font-arabic text-xs text-emeraldDeep font-bold">سُورَةُ النَّبَإِ</span>
+                            </div>
+                            <div class="flex gap-1.5">
+                                <span class="bg-emeraldDeep text-white text-[9px] px-2 py-1 rounded-md"><i class="fa-solid fa-eye-slash"></i> Practice</span>
+                                <span class="bg-white border border-stone-300 text-[9px] px-2 py-1 rounded-md">Track Ayahs</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 px-1 text-center">
+                        <h3 data-i18n="sc3_title" class="font-bold text-sm text-stone-900 group-hover:text-emeraldDeep">Hifz Tracker</h3>
+                        <p data-i18n="sc3_sub" class="text-xs text-stone-500 mt-0.5">Track all 6,236 Ayahs</p>
+                    </div>
+                </div>
+
+                <!-- Screen 4: Settings & Multi-Language (7025.jpg) -->
+                <div onclick="openModal(3)" class="group bg-creamBg rounded-3xl p-3 shadow-sm hover:shadow-xl border border-stone-200 hover:border-emeraldDeep transition-all cursor-pointer flex flex-col">
+                    <div class="bg-white rounded-2xl p-3 flex-1 border border-stone-200/80 space-y-2.5 text-left">
+                        <h4 class="font-bold text-xs text-stone-900">Settings & Preferences</h4>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100 space-y-1.5 text-[10px]">
+                            <p class="font-bold text-stone-800"><i class="fa-solid fa-language text-emeraldDeep"></i> App & Translation Language</p>
+                            <div class="flex items-center gap-1.5 font-semibold text-emeraldDeep">
+                                <span class="w-2.5 h-2.5 rounded-full border-2 border-emeraldDeep bg-emeraldDeep inline-block"></span> English (English)
+                            </div>
+                            <div class="flex items-center gap-1.5 text-stone-700">
+                                <span class="w-2.5 h-2.5 rounded-full border border-stone-400 inline-block"></span> বাংলা (Bengali)
+                            </div>
+                            <div class="flex items-center gap-1.5 text-stone-700">
+                                <span class="w-2.5 h-2.5 rounded-full border border-stone-400 inline-block"></span> العربية (Arabic)
+                            </div>
+                            <div class="flex items-center gap-1.5 text-stone-700">
+                                <span class="w-2.5 h-2.5 rounded-full border border-stone-400 inline-block"></span> اردو (Urdu)
+                            </div>
+                        </div>
+                        <div class="bg-creamBg p-2.5 rounded-xl border border-stone-100">
+                            <p class="text-[10px] font-bold mb-1.5">Theme & Dark Mode</p>
+                            <div class="grid grid-cols-3 gap-1 text-[9px] text-center font-semibold">
+                                <span class="bg-white border border-stone-200 py-1 rounded">System</span>
+                                <span class="bg-goldSoft text-amber-950 py-1 rounded">☀ Light</span>
+                                <span class="bg-white border border-stone-200 py-1 rounded">🌙 Dark</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 px-1 text-center">
+                        <h3 data-i18n="sc4_title" class="font-bold text-sm text-stone-900 group-hover:text-emeraldDeep">Languages & Themes</h3>
+                        <p data-i18n="sc4_sub" class="text-xs text-stone-500 mt-0.5">Multi-language & Dark Mode</p>
+                    </div>
+                </div>
+
+                <!-- Screen 5: Developer Profile (7026.jpg) -->
+                <div onclick="openModal(4)" class="group bg-creamBg rounded-3xl p-3 shadow-sm hover:shadow-xl border border-stone-200 hover:border-emeraldDeep transition-all cursor-pointer flex flex-col">
+                    <div class="bg-white rounded-2xl p-3 flex-1 border border-stone-200/80 flex flex-col justify-between text-left">
+                        <div class="bg-emeraldDeep text-white p-3.5 rounded-2xl space-y-2 h-full flex flex-col justify-between">
+                            <div>
+                                <span class="text-[9px] bg-white/15 text-goldAccent px-2 py-0.5 rounded-full">Developer Profile</span>
+                                <h4 class="font-bold text-sm mt-2">Rasel Private Ltd</h4>
+                                <p class="text-[10px] text-goldAccent"><i class="fa-solid fa-location-dot"></i> Location: Bangladesh</p>
+                            </div>
+                            <div class="space-y-1.5 text-[9px] text-stone-200 leading-relaxed border-t border-white/15 pt-2">
+                                <p class="text-goldAccent font-bold">Our Work</p>
+                                <p>Privacy-first, offline-capable Islamic software & educational tools from Bangladesh for the global Ummah.</p>
+                            </div>
+                            <div class="text-[9px] text-stone-300 pt-1">
+                                Version 1.0 • Offline Edition
+                            </div>
+                        </div>
+                    </div>
+                    <div class="pt-3 px-1 text-center">
+                        <h3 data-i18n="sc5_title" class="font-bold text-sm text-stone-900 group-hover:text-emeraldDeep">Developer Profile</h3>
+                        <p data-i18n="sc5_sub" class="text-xs text-stone-500 mt-0.5">Rasel Private Ltd (Bangladesh)</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- How to Download & Use Guide Section -->
+    <section id="how-to-use" class="py-16 bg-creamBg border-b border-stone-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span data-i18n="guide_badge" class="text-emeraldDeep font-bold text-sm uppercase tracking-wider">Step-by-Step Guide</span>
+                <h2 data-i18n="guide_title" class="text-2xl sm:text-4xl font-bold text-stone-900 mt-1 mb-3">How to Download & Use</h2>
+                <p data-i18n="guide_desc" class="text-stone-600 text-sm sm:text-base">
+                    Follow these 4 simple steps to install and start using Al-Quran Sharif on your device.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Step 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 flex gap-4 items-start">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldAccent font-bold text-lg flex items-center justify-center shrink-0">1</div>
+                    <div>
+                        <h3 data-i18n="step1_title" class="text-lg font-bold text-stone-900 mb-1">Download APK from GitHub</h3>
+                        <p data-i18n="step1_desc" class="text-stone-600 text-sm leading-relaxed">
+                            Click the Download button above to visit our official GitHub releases page (github.com/RussellPrivateLTD/Al-Quran-global/releases) and download the latest .apk file.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 flex gap-4 items-start">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldAccent font-bold text-lg flex items-center justify-center shrink-0">2</div>
+                    <div>
+                        <h3 data-i18n="step2_title" class="text-lg font-bold text-stone-900 mb-1">Scan with VirusTotal (Optional)</h3>
+                        <p data-i18n="step2_desc" class="text-stone-600 text-sm leading-relaxed">
+                            If you have any doubt about any app, you can scan it on VirusTotal.com. If you have any doubt, feel free to scan our Quran Sharif APK or link as well.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 flex gap-4 items-start">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldAccent font-bold text-lg flex items-center justify-center shrink-0">3</div>
+                    <div>
+                        <h3 data-i18n="step3_title" class="text-lg font-bold text-stone-900 mb-1">Install on Your Android Phone</h3>
+                        <p data-i18n="step3_desc" class="text-stone-600 text-sm leading-relaxed">
+                            Tap the downloaded file and allow "Install from Unknown Sources" in your browser or file manager settings to complete installation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-stone-200 flex gap-4 items-start">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldAccent font-bold text-lg flex items-center justify-center shrink-0">4</div>
+                    <div>
+                        <h3 data-i18n="step4_title" class="text-lg font-bold text-stone-900 mb-1">Read Offline & Download Tilawat</h3>
+                        <p data-i18n="step4_desc" class="text-stone-600 text-sm leading-relaxed">
+                            Choose your preferred language in Settings. Read Quran and Tafsir completely offline anytime, and use internet only when downloading audio recitations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Privacy Policy Section -->
+    <section id="privacy" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border border-stone-200 rounded-3xl p-6 sm:p-10 bg-creamBg/60">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="w-11 h-11 rounded-xl bg-emeraldDeep text-goldAccent flex items-center justify-center text-lg">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-emeraldDeep">Rasel Private Ltd</span>
+                        <h2 data-i18n="pp_title" class="text-2xl sm:text-3xl font-bold text-stone-900">Privacy Policy</h2>
+                    </div>
+                </div>
+
+                <p data-i18n="pp_intro" class="text-stone-600 text-sm sm:text-base leading-relaxed mb-6">
+                    Effective Date: 2026 • Developed by <strong>Rasel Private Ltd (Bangladesh)</strong>. Your spiritual privacy is sacred to us. This Privacy Policy explains how Al-Quran Sharif operates regarding your data.
+                </p>
+
+                <div class="space-y-5 text-sm sm:text-base text-stone-700 leading-relaxed">
+                    <div class="bg-white p-5 rounded-2xl border border-stone-200/80">
+                        <h3 data-i18n="pp_1_title" class="font-bold text-stone-900 mb-1.5">1. Zero Personal Data Collection</h3>
+                        <p data-i18n="pp_1_desc">
+                            Al-Quran Sharif does not require account registration, login, phone numbers, email addresses, or location access. We do not collect, store, or transmit any personally identifiable information (PII) to any external server.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-stone-200/80">
+                        <h3 data-i18n="pp_2_title" class="font-bold text-stone-900 mb-1.5">2. 100% Ad-Free & No Tracking SDKs</h3>
+                        <p data-i18n="pp_2_desc">
+                            This application contains zero advertisements, zero ad networks, and zero third-party behavioral tracking tools. Your Quran reading remains completely free from commercial interruptions or inappropriate ads.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-stone-200/80">
+                        <h3 data-i18n="pp_3_title" class="font-bold text-stone-900 mb-1.5">3. Offline Storage & Optional Internet Usage</h3>
+                        <p data-i18n="pp_3_desc">
+                            All Quranic text, translations, Tafsir, bookmarks, daily reading goals, and Hifz memorization progress are stored locally on your own device. Internet permission is used solely when you manually choose to download audio recitations (Tilawat) or check for app updates.
+                        </p>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-stone-200/80">
+                        <h3 data-i18n="pp_4_title" class="font-bold text-stone-900 mb-1.5">4. Contact & Open Repository</h3>
+                        <p data-i18n="pp_4_desc">
+                            For questions or feedback, you can visit our official repository at <a href="https://github.com/RussellPrivateLTD/Al-Quran-global" target="_blank" rel="noopener noreferrer" class="text-emeraldDeep font-semibold underline">github.com/RussellPrivateLTD/Al-Quran-global</a>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="islamic-pattern text-white pt-14 pb-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-white/10 backdrop-blur-sm border border-white/15 rounded-3xl p-6 sm:p-8 mb-10 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="space-y-2 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 text-xs font-semibold text-goldAccent bg-black/25 px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-building"></i> Developer Profile • Verified
+                    </div>
+                    <h3 class="text-2xl font-bold">Rasel Private Ltd</h3>
+                    <p class="text-xs text-goldAccent flex items-center gap-1.5">
+                        <i class="fa-solid fa-location-dot"></i> Location: Bangladesh
+                    </p>
+                    <p data-i18n="footer_desc" class="text-sm text-stone-200 leading-relaxed pt-1">
+                        Rasel Private Ltd builds thoughtful, 100% ad-free, privacy-first, offline-capable Islamic software from Bangladesh for the global Ummah—seeking only the pleasure and forgiveness of Allah (SWT).
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto shrink-0">
+                    <a href="https://github.com/RussellPrivateLTD/Al-Quran-global/releases" target="_blank" rel="noopener noreferrer"
+                       class="bg-goldAccent hover:bg-amber-400 text-emeraldDeep font-bold text-sm px-6 py-3.5 rounded-xl text-center transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-github text-lg"></i> <span data-i18n="footer_btn_gh">Download on GitHub</span>
+                    </a>
+                    <a href="https://www.virustotal.com/gui/home/url" target="_blank" rel="noopener noreferrer"
+                       class="bg-white/15 hover:bg-white/25 text-white font-medium text-sm px-6 py-3 rounded-xl text-center transition-colors flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-shield-halved text-emerald-300"></i> <span data-i18n="footer_btn_vt">Scan on VirusTotal</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="border-t border-white/15 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-stone-300">
+                <p>© 2026 <strong>Rasel Private Ltd</strong> (Bangladesh). All rights reserved.</p>
+                <p>Al-Quran Sharif • Version 1.0 (Global Ad-Free Offline Edition)</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal for Viewing Full Screenshot Details -->
+    <div id="screenModal" dir="ltr" class="fixed inset-0 z-50 hidden bg-black/75 backdrop-blur-sm flex items-center justify-center p-4" onclick="closeModal(event)">
+        <div class="bg-white rounded-3xl max-w-md w-full p-5 shadow-2xl relative" onclick="event.stopPropagation()">
+            <button onclick="forceCloseModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-stone-100 hover:bg-stone-200 text-stone-700 flex items-center justify-center cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="mb-4 pr-8">
+                <span id="modalBadge" class="text-xs font-bold bg-emerald-100 text-emeraldDeep px-2.5 py-1 rounded-full">Screen Preview</span>
+                <h3 id="modalTitle" class="text-xl font-bold text-stone-900 mt-2">Title</h3>
+                <p id="modalDesc" class="text-sm text-stone-600 mt-1">Description</p>
+            </div>
+            <div id="modalPreviewBox" class="bg-creamBg p-4 rounded-2xl border border-stone-200"></div>
+            <div class="mt-5 flex justify-between items-center">
+                <button onclick="prevModal()" class="text-sm font-semibold text-stone-600 hover:text-emeraldDeep px-3 py-1.5 rounded-lg bg-stone-100 cursor-pointer">
+                    <i class="fa-solid fa-chevron-left mr-1"></i> Prev
+                </button>
+                <span id="modalCounter" class="text-xs font-medium text-stone-500">1 / 5</span>
+                <button onclick="nextModal()" class="text-sm font-semibold text-stone-600 hover:text-emeraldDeep px-3 py-1.5 rounded-lg bg-stone-100 cursor-pointer">
+                    Next <i class="fa-solid fa-chevron-right ml-1"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Box -->
+    <div id="toastBox" class="fixed bottom-5 right-5 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-stone-900 text-white px-4 py-3 rounded-xl shadow-xl border border-stone-700 flex items-center gap-3 text-sm">
+            <i class="fa-solid fa-circle-check text-goldAccent text-base"></i>
+            <span id="toastMessage">Link copied to clipboard!</span>
+        </div>
+    </div>
+
+    <script>
+        // Multi-language Dictionary: English (Default), Bengali, Hindi, Arabic, Urdu
+        const translations = {
+            en: {
+                dir: "ltr",
+                nav_mission: "Our Purpose",
+                nav_screens: "Screenshots",
+                nav_guide: "How to Use",
+                nav_security: "VirusTotal",
+                nav_privacy: "Privacy Policy",
+                nav_download: "Download",
+                hero_badge: "100% Ad-Free • Works Offline • Audio Download Optional",
+                hero_salam: "Assalamu Alaikum Warahmatullah",
+                hero_title: "Read, Reflect & Memorize the Holy Quran Without Distractions",
+                hero_desc: "Built for Muslims in Bangladesh and across the globe. Complete 114 Surahs, authentic Tafsir, daily goals, and Hifz tracker work completely offline—internet is only needed if you choose to download audio recitations.",
+                btn_github_sub: "Official GitHub Release",
+                btn_github_main: "Download App (APK)",
+                btn_vt: "Scan on VirusTotal",
+                btn_copy: "Copy Link",
+                mission_badge: "Why We Built This App 100% Ad-Free (Sadaqah Jariyah)",
+                mission_title: "Protecting the Sanctity of Worship & Seeking Allah's Forgiveness",
+                mission_p1: "When we looked at most Quran apps available on the Play Store, we noticed they are filled with advertisements. Often, inappropriate or indecent ads suddenly pop up while someone is reciting the Holy Quran or preparing for Salah—which can disturb focus and violate the sanctity of worship.",
+                mission_p2: "With that concern in mind, we decided to build a complete, clean, and distraction-free Al-Quran Sharif application so that people in Bangladesh as well as brothers and sisters from countries around the world can recite, understand, and memorize the Quran with complete peace of mind.",
+                mission_dua: "\"We deliberately kept this app 100% free of advertisements for the long term. Our sincere hope and prayer is that as long as you continue reading the Holy Quran through this app, Almighty Allah (SWT) will accept it as a continuous charity (Sadaqah Jariyah) and forgive our minor sins. Please keep us in your prayers.\"",
+                offline_title: "Works Completely Offline",
+                offline_desc: "All 114 Surahs, Arabic text, translations, Tafsir, and Hifz tracking work 100% offline without internet.",
+                audio_title: "Internet Only for Audio Download",
+                audio_desc: "An internet connection is only needed when downloading the app or downloading Tilawat (audio recitations).",
+                vt_badge: "VirusTotal Scan Option",
+                vt_title: "Scan with VirusTotal If You Have Any Doubt",
+                vt_quote: "\"If you have any doubt about any app, you can scan it with VirusTotal. If you have any doubt, you can also scan our Quran Sharif app using VirusTotal.\"",
+                vt_btn_open: "Open VirusTotal Scanner",
+                vt_btn_copy: "Copy App Link to Scan",
+                ss_badge: "App Interface Preview",
+                ss_title: "Inside Al-Quran Sharif App",
+                ss_desc: "Explore the actual app screens featuring eye-comfort themes, offline Tafsir, Hifz memorization tracker, and multi-language settings. Tap any screen to enlarge.",
+                sc1_title: "Home & Daily Goal",
+                sc1_sub: "Resume reading & streaks",
+                sc2_title: "Recitation & Tafsir",
+                sc2_sub: "Translation, Audio & Memory Test",
+                sc3_title: "Hifz Tracker",
+                sc3_sub: "Track all 6,236 Ayahs",
+                sc4_title: "Languages & Themes",
+                sc4_sub: "Multi-language & Dark Mode",
+                sc5_title: "Developer Profile",
+                sc5_sub: "Rasel Private Ltd (Bangladesh)",
+                guide_badge: "Step-by-Step Guide",
+                guide_title: "How to Download & Use",
+                guide_desc: "Follow these 4 simple steps to install and start using Al-Quran Sharif on your device.",
+                step1_title: "Download APK from GitHub",
+                step1_desc: "Click the Download button above to visit our official GitHub releases page (github.com/RussellPrivateLTD/Al-Quran-global/releases) and download the latest .apk file.",
+                step2_title: "Scan with VirusTotal (Optional)",
+                step2_desc: "If you have any doubt about any app, you can scan it on VirusTotal.com. If you have any doubt, feel free to scan our Quran Sharif APK or link as well.",
+                step3_title: "Install on Your Android Phone",
+                step3_desc: "Tap the downloaded file and allow \"Install from Unknown Sources\" in your browser or file manager settings to complete installation.",
+                step4_title: "Read Offline & Download Tilawat",
+                step4_desc: "Choose your preferred language in Settings. Read Quran and Tafsir completely offline anytime, and use internet only when downloading audio recitations.",
+                pp_title: "Privacy Policy",
+                pp_intro: "Effective Date: 2026 • Developed by Rasel Private Ltd (Bangladesh). Your spiritual privacy is sacred to us. This Privacy Policy explains how Al-Quran Sharif operates regarding your data.",
+                pp_1_title: "1. Zero Personal Data Collection",
+                pp_1_desc: "Al-Quran Sharif does not require account registration, login, phone numbers, email addresses, or location access. We do not collect, store, or transmit any personally identifiable information (PII) to any external server.",
+                pp_2_title: "2. 100% Ad-Free & No Tracking SDKs",
+                pp_2_desc: "This application contains zero advertisements, zero ad networks, and zero third-party behavioral tracking tools. Your Quran reading remains completely free from commercial interruptions or inappropriate ads.",
+                pp_3_title: "3. Offline Storage & Optional Internet Usage",
+                pp_3_desc: "All Quranic text, translations, Tafsir, bookmarks, daily reading goals, and Hifz memorization progress are stored locally on your own device. Internet permission is used solely when you manually choose to download audio recitations (Tilawat) or check for app updates.",
+                pp_4_title: "4. Contact & Open Repository",
+                pp_4_desc: "For questions or feedback, you can visit our official repository at github.com/RussellPrivateLTD/Al-Quran-global.",
+                footer_desc: "Rasel Private Ltd builds thoughtful, 100% ad-free, privacy-first, offline-capable Islamic software from Bangladesh for the global Ummah—seeking only the pleasure and forgiveness of Allah (SWT).",
+                footer_btn_gh: "Download on GitHub",
+                footer_btn_vt: "Scan on VirusTotal",
+                toast_copied: "Link copied to clipboard!"
+            },
+            bn: {
+                dir: "ltr",
+                nav_mission: "আমাদের উদ্দেশ্য",
+                nav_screens: "স্ক্রিনশট",
+                nav_guide: "ব্যবহার বিধি",
+                nav_security: "ভাইরাসটোটাল",
+                nav_privacy: "প্রাইভেসি পলিসি",
+                nav_download: "ডাউনলোড",
+                hero_badge: "১০০% বিজ্ঞাপনমুক্ত • সম্পূর্ণ অফলাইন • তিলাওয়াত ডাউনলোড সুবিধা",
+                hero_salam: "আসসালামু আলাইকুম ওয়ারাহমাতুল্লাহ",
+                hero_title: "কোনো বিজ্ঞাপন ছাড়াই পবিত্র কুরআন শরীফ পড়ুন, বুঝুন ও হিফজ করুন",
+                hero_desc: "বাংলাদেশের মানুষসহ বিশ্বের সকল দেশের মুসলিম ভাই-বোনদের জন্য তৈরি। সম্পূর্ণ ১১৪টি সূরা, তাফসির ও হিফজ ট্র্যাকার অফলাইনে চলে—শুধুমাত্র অ্যাপ ও তিলাওয়াত অডিও ডাউনলোডের জন্য ইন্টারনেট প্রয়োজন হতে পারে।",
+                btn_github_sub: "অফিসিয়াল গিটহাব রিলিজ",
+                btn_github_main: "অ্যাপ ডাউনলোড করুন (APK)",
+                btn_vt: "VirusTotal দিয়ে স্ক্যান করুন",
+                btn_copy: "লিংক কপি করুন",
+                mission_badge: "কেন অ্যাপটি ১০০% বিজ্ঞাপনমুক্ত রাখলাম (সদকায়ে জারিয়াহ)",
+                mission_title: "নামাজ ও ইবাদতের পবিত্রতা রক্ষা এবং আল্লাহর ক্ষমা লাভের আশায়",
+                mission_p1: "আমরা লক্ষ্য করলাম যে প্লে-স্টোরে থাকা বেশিরভাগ কুরআন অ্যাপই বিজ্ঞাপনে ভরা। অনেক সময় কুরআন তিলাওয়াত করার সময় বা নামাজের প্রস্তুতির মুহূর্তে হঠাৎ অশ্লীল বা অনাকাঙ্ক্ষিত বিজ্ঞাপন সামনে চলে আসে—যা মনোযোগ নষ্ট করে এবং ইবাদত ও নামাজের পবিত্রতা ক্ষুণ্ণ করে।",
+                mission_p2: "এই চিন্তাটি মাথায় রেখেই আমরা আপনাদের জন্য একটি পূর্ণাঙ্গ, পরিচ্ছন্ন এবং বিজ্ঞাপনমুক্ত আল-কুরআন শরীফ অ্যাপ তৈরি করার সিদ্ধান্ত নিলাম—যাতে বাংলাদেশের মানুষসহ বিশ্বের বিভিন্ন দেশের মানুষেরাও সম্পূর্ণ প্রশান্তির সাথে এটি ব্যবহার করতে পারেন।",
+                mission_dua: "\"দীর্ঘমেয়াদিভাবে এই অ্যাপে কোনো বিজ্ঞাপন যুক্ত করা হয়নি। আমাদের একান্ত আশা ও দোয়া—আপনারা যতদিন এই অ্যাপের মাধ্যমে পবিত্র কুরআন শরীফ পড়বেন, এর উসিলায় মহান আল্লাহ তায়ালা যেন এটিকে সদকায়ে জারিয়াহ হিসেবে কবুল করেন এবং আমার ছোটখাটো গুনাহগুলো মাফ করে দেন। আমাদের জন্য দোয়া করবেন।\"",
+                offline_title: "সম্পূর্ণ অফলাইনে চলে",
+                offline_desc: "১১৪টি সূরা, আরবি টেক্সট, অনুবাদ, তাফসির এবং হিফজ ট্র্যাকার ইন্টারনেট ছাড়াই ১০০% অফলাইনে চলে।",
+                audio_title: "শুধু তিলাওয়াত ডাউনলোডে ইন্টারনেট",
+                audio_desc: "অ্যাপটি ডাউনলোড করতে এবং পছন্দের ক্বারীর অডিও তিলাওয়াত ডাউনলোড করতেই কেবল ইন্টারনেট প্রয়োজন হবে।",
+                vt_badge: "ভাইরাসটোটাল স্ক্যান অপশন",
+                vt_title: "সন্দেহ হলে VirusTotal দিয়ে স্ক্যান করে নিতে পারেন",
+                vt_quote: "\"যেকোনো অ্যাপ সন্দেহ হলে ভাইরাসটোটাল (VirusTotal) দিয়ে স্ক্যান করে নিতে পারেন। সন্দেহ থাকলে আমাদের কুরআন শরীফ অ্যাপটিও ভাইরাসটোটাল দিয়ে স্ক্যান করে নিতে পারেন।\"",
+                vt_btn_open: "VirusTotal স্ক্যানার খুলুন",
+                vt_btn_copy: "স্ক্যানের জন্য লিংক কপি করুন",
+                ss_badge: "অ্যাপ ইন্টারফেস প্রিভিউ",
+                ss_title: "অ্যাপের ভেতরের স্ক্রিনশটসমূহ",
+                ss_desc: "চোখের আরামদায়ক ডিজাইন, অফলাইন তাফসির, হিফজ ট্র্যাকার এবং বহুভাষিক সেটিংসের বাস্তব দৃশ্য দেখুন। বড় করে দেখতে স্ক্রিনে ট্যাপ করুন।",
+                sc1_title: "হোম ও ডেইলি গোল",
+                sc1_sub: "সর্বশেষ পঠিত আয়াত ও স্ট্রিক",
+                sc2_title: "তিলাওয়াত ও তাফসির",
+                sc2_sub: "অনুবাদ, অডিও ও মেমোরি টেস্ট",
+                sc3_title: "হিফজ ট্র্যাকার",
+                sc3_sub: "৬,২৩৬ আয়াত মুখস্থের হিসাব",
+                sc4_title: "ভাষা ও থিম মোড",
+                sc4_sub: "বাংলা, ইংরেজি, আরবি, উর্দু ও ডার্ক মোড",
+                sc5_title: "ডেভেলপার প্রোফাইল",
+                sc5_sub: "Rasel Private Ltd (Bangladesh)",
+                guide_badge: "ধাপে ধাপে নির্দেশিকা",
+                guide_title: "কিভাবে ডাউনলোড ও ব্যবহার করবেন",
+                guide_desc: "মাত্র ৪টি সহজ ধাপে আপনার মোবাইলে অ্যাপটি ইন্সটল ও ব্যবহার শুরু করুন।",
+                step1_title: "GitHub থেকে APK ডাউনলোড করুন",
+                step1_desc: "উপরে দেওয়া ডাউনলোড বাটনে ক্লিক করে আমাদের অফিসিয়াল গিটহাব রিলিজ পেজ (github.com/RussellPrivateLTD/Al-Quran-global/releases) থেকে সর্বশেষ .apk ফাইলটি ডাউনলোড করুন।",
+                step2_title: "VirusTotal দিয়ে স্ক্যান (ঐচ্ছিক)",
+                step2_desc: "যেকোনো অ্যাপ সন্দেহ হলে ভাইরাসটোটাল দিয়ে স্ক্যান করে নিতে পারেন। সন্দেহ থাকলে আমাদের কুরআন শরীফ অ্যাপটিও স্ক্যান করে নিতে পারেন।",
+                step3_title: "অ্যান্ড্রয়েড ফোনে ইন্সটল করুন",
+                step3_desc: "ডাউনলোড হওয়া ফাইলে ট্যাপ করুন এবং ব্রাউজার বা ফাইল ম্যানেজার থেকে \"Install from Unknown Sources\" অনুমতি দিয়ে ইন্সটল সম্পন্ন করুন।",
+                step4_title: "অফলাইনে পড়ুন ও তিলাওয়াত ডাউনলোড করুন",
+                step4_desc: "Settings থেকে আপনার পছন্দের ভাষা নির্বাচন করুন। যেকোনো সময় অফলাইনে কুরআন ও তাফসির পড়ুন এবং প্রয়োজনে ইন্টারনেট দিয়ে তিলাওয়াত ডাউনলোড করুন।",
+                pp_title: "প্রাইভেসি পলিসি (Privacy Policy)",
+                pp_intro: "কার্যকর তারিখ: ২০২৬ • নির্মাতা: Rasel Private Ltd (Bangladesh)। আপনার ব্যক্তিগত গোপনীয়তা আমাদের কাছে অত্যন্ত পবিত্র। এই প্রাইভেসি পলিসিতে অ্যাপটির তথ্য সুরক্ষা নীতি তুলে ধরা হলো।",
+                pp_1_title: "১. কোনো ব্যক্তিগত তথ্য সংগ্রহ করা হয় না",
+                pp_1_desc: "এই অ্যাপটি ব্যবহার করতে কোনো অ্যাকাউন্ট খোলা, লগইন, মোবাইল নম্বর, ইমেইল বা লোকেশনের প্রয়োজন নেই। আমরা ব্যবহারকারীর কোনো ব্যক্তিগত তথ্য সংগ্রহ বা সার্ভারে সংরক্ষণ করি না।",
+                pp_2_title: "২. ১০০% বিজ্ঞাপনমুক্ত ও ট্র্যাকিংমুক্ত",
+                pp_2_desc: "অ্যাপটিতে কোনো ধরনের বিজ্ঞাপন (Ads), অ্যাড নেটওয়ার্ক বা থার্ড-পার্টি ট্র্যাকিং নেই। ফলে কুরআন তিলাওয়াতের সময় কোনো অশ্লীল বা বিরক্তিকর বিজ্ঞাপন আসার সুযোগ নেই।",
+                pp_3_title: "৩. অফলাইন স্টোরেজ ও ইন্টারনেট ব্যবহার",
+                pp_3_desc: "কুরআনের টেক্সট, অনুবাদ, তাফসির, বুকমার্ক ও হিফজ অগ্রগতির তথ্য শুধুমাত্র আপনার নিজের ফোনেই সংরক্ষিত থাকে। শুধুমাত্র আপনি যখন অডিও তিলাওয়াত ডাউনলোড করবেন তখনই ইন্টারনেট ব্যবহৃত হবে।",
+                pp_4_title: "৪. যোগাযোগ ও রিপোজিটরি",
+                pp_4_desc: "যেকোনো প্রশ্ন বা মতামতের জন্য আমাদের অফিসিয়াল গিটহাব রিপোজিটরি ভিজিট করুন: github.com/RussellPrivateLTD/Al-Quran-global।",
+                footer_desc: "Rasel Private Ltd বাংলাদেশ থেকে বিশ্ব মুসলিম উম্মাহর জন্য তৈরি করছে ১০০% বিজ্ঞাপনমুক্ত ও অফলাইন ইসলামিক সফটওয়্যার—একমাত্র মহান আল্লাহর সন্তুষ্টি ও ক্ষমা লাভের আশায়।",
+                footer_btn_gh: "GitHub থেকে ডাউনলোড",
+                footer_btn_vt: "VirusTotal স্ক্যান",
+                toast_copied: "লিংক কপি করা হয়েছে!"
+            },
+            hi: {
+                dir: "ltr",
+                nav_mission: "हमारा उद्देश्य",
+                nav_screens: "स्क्रीनशॉट्स",
+                nav_guide: "उपयोग कैसे करें",
+                nav_security: "VirusTotal",
+                nav_privacy: "प्राइवेसी पॉलिसी",
+                nav_download: "डाउनलोड",
+                hero_badge: "100% विज्ञापन-मुक्त • ऑफ़लाइन चलता है • ऑडियो डाउनलोड वैकल्पिक",
+                hero_salam: "अस्सलामु अलैकुम व रहमतुल्लाह",
+                hero_title: "बिना किसी विज्ञापन के पवित्र कुरान शरीफ पढ़ें, समझें और हिफ़्ज़ करें",
+                hero_desc: "बांग्लादेश और दुनिया भर के मुसलमानों के लिए बनाया गया। सभी 114 सूरह, तफ़सीर और हिफ़्ज़ ट्रैकर पूरी तरह ऑफ़लाइन काम करते हैं—केवल ऐप और तिलावत ऑडियो डाउनलोड करने के लिए इंटरनेट की आवश्यकता हो सकती है।",
+                btn_github_sub: "आधिकारिक GitHub रिलीज़",
+                btn_github_main: "ऐप डाउनलोड करें (APK)",
+                btn_vt: "VirusTotal पर स्कैन करें",
+                btn_copy: "लिंक कॉपी करें",
+                mission_badge: "हमने यह ऐप 100% विज्ञापन-मुक्त क्यों बनाया (सदक़ा-ए-जारिया)",
+                mission_title: "नमाज़ और इबादत की पवित्रता की रक्षा और अल्लाह की माफ़ी की उम्मीद",
+                mission_p1: "हमने देखा कि प्ले स्टोर पर मौजूद ज़्यादातर कुरान ऐप्स विज्ञापनों से भरे होते हैं। कई बार कुरान पढ़ते समय या नमाज़ की तैयारी के दौरान अचानक अश्लील या अनुचित विज्ञापन सामने आ जाते हैं, जिससे ध्यान भंग होता है और इबादत की पवित्रता प्रभावित होती है।",
+                mission_p2: "इसी सोच को ध्यान में रखते हुए हमने आपके लिए एक संपूर्ण और विज्ञापन-मुक्त अल-कुरान शरीफ ऐप बनाया है, ताकि बांग्लादेश और दुनिया भर के लोग पूरी शांति के साथ इसका उपयोग कर सकें।",
+                mission_dua: "\"हमने जानबूझकर इस ऐप में कोई विज्ञापन नहीं जोड़ा है। हमारी सच्ची दुआ है कि जब तक आप इस ऐप से कुरान शरीफ पढ़ते रहेंगे, अल्लाह तआला इसे सदक़ा-ए-जारिया के रूप में क़बूल करे और हमारे छोटे-मोटे गुनाहों को माफ़ फ़रमाए। हमें अपनी दुआओं में याद रखें।\"",
+                offline_title: "पूरी तरह ऑफ़लाइन चलता है",
+                offline_desc: "सभी 114 सूरह, अरबी टेक्स्ट, अनुवाद, तफ़सीर और हिफ़्ज़ ट्रैकर बिना इंटरनेट 100% ऑफ़लाइन काम करते हैं।",
+                audio_title: "केवल तिलावत डाउनलोड के लिए इंटरनेट",
+                audio_desc: "ऐप डाउनलोड करने और अपनी पसंद की तिलावत ऑडियो डाउनलोड करने के लिए ही इंटरनेट की आवश्यकता होती है।",
+                vt_badge: "VirusTotal स्कैन विकल्प",
+                vt_title: "संदेह होने पर VirusTotal से स्कैन कर सकते हैं",
+                vt_quote: "\"किसी भी ऐप पर संदेह होने पर आप उसे VirusTotal से स्कैन कर सकते हैं। यदि आपको कोई संदेह हो, तो आप हमारे कुरान शरीफ ऐप को भी VirusTotal से स्कैन कर सकते हैं।\"",
+                vt_btn_open: "VirusTotal स्कैनर खोलें",
+                vt_btn_copy: "स्कैन के लिए लिंक कॉपी करें",
+                ss_badge: "ऐप इंटरफ़ेस पूर्वावलोकन",
+                ss_title: "ऐप के अंदर के स्क्रीनशॉट्स",
+                ss_desc: "आरामदायक थीम, ऑफ़लाइन तफ़सीर, हिफ़्ज़ ट्रैकर और बहुभाषी सेटिंग्स देखें। बड़ा देखने के लिए किसी भी स्क्रीन पर टैप करें।",
+                sc1_title: "होम और डेली गोल",
+                sc1_sub: "पढ़ाई जारी रखें और स्ट्रीक",
+                sc2_title: "तिलावत और तफ़सीर",
+                sc2_sub: "अनुवाद, ऑडियो और मेमोरी टेस्ट",
+                sc3_title: "हिफ़्ज़ ट्रैकर",
+                sc3_sub: "सभी 6,236 आयतों का हिसाब",
+                sc4_title: "भाषाएं और थीम",
+                sc4_sub: "बहुभाषी और डार्क मोड",
+                sc5_title: "डेवलपर प्रोफ़ाइल",
+                sc5_sub: "Rasel Private Ltd (Bangladesh)",
+                guide_badge: "चरण-दर-चरण मार्गदर्शिका",
+                guide_title: "डाउनलोड और उपयोग कैसे करें",
+                guide_desc: "अपने फ़ोन पर ऐप इंस्टॉल करने के लिए इन 4 आसान चरणों का पालन करें।",
+                step1_title: "GitHub से APK डाउनलोड करें",
+                step1_desc: "ऊपर दिए गए डाउनलोड बटन पर क्लिक करके हमारे आधिकारिक GitHub रिलीज़ (github.com/RussellPrivateLTD/Al-Quran-global/releases) से नवीनतम .apk फ़ाइल डाउनलोड करें।",
+                step2_title: "VirusTotal से स्कैन करें (वैकल्पिक)",
+                step2_desc: "किसी भी ऐप पर संदेह होने पर आप उसे VirusTotal.com से स्कैन कर सकते हैं। संदेह होने पर हमारे कुरान शरीफ ऐप को भी स्कैन कर सकते हैं।",
+                step3_title: "अपने एंड्रॉइड फ़ोन पर इंस्टॉल करें",
+                step3_desc: "डाउनलोड की गई फ़ाइल पर टैप करें और इंस्टॉलेशन पूरा करने के लिए \"Install from Unknown Sources\" की अनुमति दें।",
+                step4_title: "ऑफ़लाइन पढ़ें और तिलावत डाउनलोड करें",
+                step4_desc: "Settings में अपनी पसंदीदा भाषा चुनें। कभी भी ऑफ़लाइन कुरान और तफ़सीर पढ़ें और आवश्यकता होने पर तिलावत डाउनलोड करें।",
+                pp_title: "प्राइवेसी पॉलिसी (Privacy Policy)",
+                pp_intro: "प्रभावी तिथि: 2026 • निर्माता: Rasel Private Ltd (Bangladesh)। आपकी गोपनीयता हमारे लिए पवित्र है।",
+                pp_1_title: "1. कोई व्यक्तिगत डेटा संग्रह नहीं",
+                pp_1_desc: "इस ऐप के लिए किसी खाते, लॉगिन, फ़ोन नंबर या ईमेल की आवश्यकता नहीं है। हम कोई भी व्यक्तिगत जानकारी एकत्र नहीं करते हैं।",
+                pp_2_title: "2. 100% विज्ञापन-मुक्त और ट्रैकिंग-मुक्त",
+                pp_2_desc: "इस ऐप में कोई विज्ञापन या थर्ड-पार्टी ट्रैकिंग नहीं है, जिससे आपकी इबादत में कोई बाधा नहीं आती।",
+                pp_3_title: "3. ऑफ़लाइन स्टोरेज और इंटरनेट उपयोग",
+                pp_3_desc: "आपका सारा डेटा आपके फ़ोन में ही सुरक्षित रहता है। इंटरनेट का उपयोग केवल तभी होता है जब आप ऑडियो तिलावत डाउनलोड करते हैं।",
+                pp_4_title: "4. संपर्क और रिपॉजिटरी",
+                pp_4_desc: "अधिक जानकारी के लिए हमारे आधिकारिक GitHub पेज पर जाएं: github.com/RussellPrivateLTD/Al-Quran-global।",
+                footer_desc: "Rasel Private Ltd बांग्लादेश से पूरी दुनिया की उम्मत के लिए 100% विज्ञापन-मुक्त और ऑफ़लाइन इस्लामिक सॉफ्टवेयर बनाता है—केवल अल्लाह की रज़ा और माफ़ी की उम्मीद में।",
+                footer_btn_gh: "GitHub से डाउनलोड करें",
+                footer_btn_vt: "VirusTotal पर स्कैन करें",
+                toast_copied: "लिंक कॉपी हो गया!"
+            },
+            ar: {
+                dir: "rtl",
+                nav_mission: "هدفنا",
+                nav_screens: "صور التطبيق",
+                nav_guide: "طريقة الاستخدام",
+                nav_security: "VirusTotal",
+                nav_privacy: "سياسة الخصوصية",
+                nav_download: "تحميل",
+                hero_badge: "خالي من الإعلانات 100% • يعمل بدون إنترنت • تحميل التلاوة اختياري",
+                hero_salam: "السلام عليكم ورحمة الله وبركاته",
+                hero_title: "اقرأ وتدبّر واحفظ القرآن الكريم بدون أي إعلانات مزعجة",
+                hero_desc: "تم تصميمه للمسلمين في بنغلاديش وجميع أنحاء العالم. السور الـ 114 والتفسير ومتتبع الحفظ تعمل بالكامل بدون إنترنت — يُحتاج الإنترنت فقط عند تحميل التطبيق أو تحميل التلاوات الصوتية.",
+                btn_github_sub: "الإصدار الرسمي على GitHub",
+                btn_github_main: "تحميل التطبيق (APK)",
+                btn_vt: "الفحص عبر VirusTotal",
+                btn_copy: "نسخ الرابط",
+                mission_badge: "لماذا جعلنا التطبيق خالياً من الإعلانات 100% (صدقة جارية)",
+                mission_title: "حماية قدسية العبادة والصلاة وطلب المغفرة من الله",
+                mission_p1: "لاحظنا أن معظم تطبيقات القرآن الكريم على المتاجر مليئة بالإعلانات، وأحياناً تظهر إعلانات غير لائقة أثناء تلاوة القرآن أو الاستعداد للصلاة، مما يشتت الخشوع ويمس قدسية العبادة.",
+                mission_p2: "انطلاقاً من هذا الحرص، قررنا بناء تطبيق القرآن الكريم الشامل والخالي تماماً من الإعلانات ليكون متاحاً لأهلنا في بنغلاديش وللمسلمين في كل دول العالم بكل طمأنينة.",
+                mission_dua: "\"لقد أبقينا هذا التطبيق خالياً من الإعلانات تماماً على المدى الطويل. رجاؤنا ودعاؤنا الصادق أن يتقبله الله تعالى صدقة جارية ما دمتم تقرؤون القرآن الكريم من خلاله، وأن يغفر لنا به ذنوبنا الصغائر. لا تنسونا من صالح دعائكم.\"",
+                offline_title: "يعمل بالكامل بدون إنترنت",
+                offline_desc: "جميع السور الـ 114 والنص القرآني والترجمات والتفسير ومتتبع الحفظ تعمل بدون إنترنت بنسبة 100%.",
+                audio_title: "الإنترنت لتحميل التلاوة فقط",
+                audio_desc: "يُستخدم الاتصال بالإنترنت فقط عند تحميل التطبيق أو تحميل التلاوات الصوتية (MP3).",
+                vt_badge: "خيار الفحص عبر VirusTotal",
+                vt_title: "يمكنك الفحص عبر VirusTotal عند وجود أي شك",
+                vt_quote: "\"إذا كان لديك شك حول أي تطبيق، يمكنك فحصه عبر VirusTotal. وإذا كان لديك أي شك، يمكنك أيضاً فحص تطبيق القرآن الكريم الخاص بنا عبر VirusTotal.\"",
+                vt_btn_open: "فتح موقع VirusTotal",
+                vt_btn_copy: "نسخ الرابط للفحص",
+                ss_badge: "معاينة واجهة التطبيق",
+                ss_title: "صور من داخل تطبيق القرآن الكريم",
+                ss_desc: "استكشف واجهات التطبيق المريحة للعين، والتفسير بدون إنترنت، ومتتبع الحفظ، وإعدادات اللغات. اضغط على أي شاشة للتكبير.",
+                sc1_title: "الرئيسية والورد اليومي",
+                sc1_sub: "متابعة القراءة والإنجاز",
+                sc2_title: "التلاوة والتفسير",
+                sc2_sub: "الترجمة والصوت واختبار الحفظ",
+                sc3_title: "متتبع الحفظ (Hifz)",
+                sc3_sub: "تتبع جميع الآيات (6,236 آية)",
+                sc4_title: "اللغات والمظهر",
+                sc4_sub: "لغات متعددة والوضع الليلي",
+                sc5_title: "ملف المطور",
+                sc5_sub: "Rasel Private Ltd (بنغلاديش)",
+                guide_badge: "دليل الاستخدام",
+                guide_title: "كيفية التحميل والاستخدام",
+                guide_desc: "اتبع هذه الخطوات الأربع البسيطة لتثبيت التطبيق واستخدامه.",
+                step1_title: "تحميل ملف APK من GitHub",
+                step1_desc: "اضغط على زر التحميل أعلاه للانتقال إلى صفحة الإصدارات الرسمية (github.com/RussellPrivateLTD/Al-Quran-global/releases) وتحميل أحدث ملف .apk.",
+                step2_title: "الفحص عبر VirusTotal (اختياري)",
+                step2_desc: "إذا كان لديك شك حول أي تطبيق، يمكنك فحصه عبر VirusTotal.com. وإذا كان لديك شك، يمكنك فحص تطبيق القرآن الكريم الخاص بنا أيضاً.",
+                step3_title: "التثبيت على هاتف أندرويد",
+                step3_desc: "اضغط على الملف الذي تم تحميله واسمح بخيار \"التثبيت من مصادر غير معروفة\" لإكمال التثبيت.",
+                step4_title: "القراءة بدون إنترنت وتحميل التلاوة",
+                step4_desc: "اختر لغتك المفضلة من الإعدادات، واقرأ القرآن والتفسير بدون إنترنت في أي وقت، واستخدم الإنترنت فقط لتحميل التلاوات.",
+                pp_title: "سياسة الخصوصية (Privacy Policy)",
+                pp_intro: "تاريخ السريان: 2026 • تطوير: Rasel Private Ltd (بنغلاديش). خصوصيتك الروحية أمانة لدينا.",
+                pp_1_title: "1. عدم جمع أي بيانات شخصية",
+                pp_1_desc: "لا يتطلب التطبيق إنشاء حساب أو تسجيل دخول أو رقم هاتف أو بريد إلكتروني، ولا نقوم بجمع أو تخزين أي بيانات شخصية.",
+                pp_2_title: "2. خالي من الإعلانات والتتبع بنسبة 100%",
+                pp_2_desc: "لا يحتوي التطبيق على أي إعلانات أو شبكات إعلانية أو أدوات تتبع، لضمان قراءة خاشعة بدون أي تشويش.",
+                pp_3_title: "3. التخزين المحلي واستخدام الإنترنت",
+                pp_3_desc: "تُحفظ جميع العلامات المرجعية وتقدم الحفظ محلياً على جهازك فقط. يُستخدم الإنترنت فقط عند طلبك تحميل التلاوات الصوتية.",
+                pp_4_title: "4. التواصل والمستودع الرسمي",
+                pp_4_desc: "للاستفسارات، تفضل بزيارة مستودعنا الرسمي: github.com/RussellPrivateLTD/Al-Quran-global.",
+                footer_desc: "تطور شركة Rasel Private Ltd من بنغلاديش برمجيات إسلامية خالية من الإعلانات وتعمل بدون إنترنت لخدمة الأمة الإسلامية ابتغاء مرضاة الله ومغفرته.",
+                footer_btn_gh: "التحميل من GitHub",
+                footer_btn_vt: "الفحص عبر VirusTotal",
+                toast_copied: "تم نسخ الرابط بنجاح!"
+            },
+            ur: {
+                dir: "rtl",
+                nav_mission: "ہمارا مقصد",
+                nav_screens: "اسکرین شاٹس",
+                nav_guide: "استعمال کا طریقہ",
+                nav_security: "VirusTotal",
+                nav_privacy: "پرائیویسی پالیسی",
+                nav_download: "ڈاؤن لوڈ",
+                hero_badge: "100% اشتہارات سے پاک • مکمل آف لائن • تلاوت ڈاؤن لوڈ کی سہولت",
+                hero_salam: "السلام علیکم ورحمۃ اللہ وبرکاتہ",
+                hero_title: "بغیر کسی اشتہار کے قرآن مجید پڑھیں، سمجھیں اور حفظ کریں",
+                hero_desc: "بنگلہ دیش اور دنیا بھر کے مسلمانوں کے لیے تیار کیا گیا۔ تمام 114 سورتیں، مستند تفسیر اور حفظ ٹریکر مکمل طور پر آف لائن چلتے ہیں—انٹرنیٹ کی ضرورت صرف ایپ یا تلاوت آڈیو ڈاؤن لوڈ کرنے کے لیے ہوتی ہے۔",
+                btn_github_sub: "آفیشل GitHub ریلیز",
+                btn_github_main: "ایپ ڈاؤن لوڈ کریں (APK)",
+                btn_vt: "VirusTotal پر اسکین کریں",
+                btn_copy: "لنک کاپی کریں",
+                mission_badge: "ہم نے یہ ایپ 100% اشتہارات سے پاک کیوں بنائی (صدقہ جاریہ)",
+                mission_title: "نماز اور عبادت کے تقدس کی حفاظت اور اللہ کی مغفرت کی امید",
+                mission_p1: "ہم نے دیکھا کہ پلے اسٹور پر موجود زیادہ تر قرآن ایپس اشتہارات سے بھری ہوتی ہیں۔ اکثر تلاوت کرتے وقت یا نماز کی تیاری کے دوران اچانک غیر اخلاقی یا نامناسب اشتہارات سامنے آ جاتے ہیں، جس سے توجہ متاثر ہوتی ہے اور عبادت کا تقدس پامال ہوتا ہے۔",
+                mission_p2: "اسی فکر کو مدنظر رکھتے ہوئے ہم نے آپ کے لیے ایک مکمل اور اشتہارات سے پاک القرآن شریف ایپ بنانے کا فیصلہ کیا تاکہ بنگلہ دیش سمیت دنیا بھر کے مسلمان مکمل سکون کے ساتھ اسے استعمال کر سکیں۔",
+                mission_dua: "\"ہم نے طویل مدت کے لیے اس ایپ میں کوئی اشتہار شامل نہیں کیا۔ ہماری مخلصانہ دعا اور امید ہے کہ جب تک آپ اس ایپ کے ذریعے قرآن مجید پڑھتے رہیں گے، اللہ تعالیٰ اسے صدقہ جاریہ کے طور پر قبول فرمائے گا اور ہمارے صغیرہ گناہوں کو معاف فرما دے گا۔ ہمیں اپنی دعاؤں میں یاد رکھیں۔\"",
+                offline_title: "مکمل طور پر آف لائن چلتا ہے",
+                offline_desc: "تمام 114 سورتیں، عربی متن، ترجمہ، تفسیر اور حفظ ٹریکر بغیر انٹرنیٹ 100% آف لائن کام کرتے ہیں۔",
+                audio_title: "صرف تلاوت ڈاؤن لوڈ کے لیے انٹرنیٹ",
+                audio_desc: "انٹرنیٹ کنکشن صرف ایپ ڈاؤن لوڈ کرنے یا تلاوتِ قرآن کی آڈیو فائلز ڈاؤن لوڈ کرنے کے لیے درکار ہے۔",
+                vt_badge: "VirusTotal اسکین آپشن",
+                vt_title: "شک ہونے پر VirusTotal سے اسکین کر سکتے ہیں",
+                vt_quote: "\"کسی بھی ایپ پر شک ہو تو اسے VirusTotal سے اسکین کر سکتے ہیں۔ اگر آپ کو کوئی شک ہو تو آپ ہماری قرآن شریف ایپ کو بھی VirusTotal سے اسکین کر سکتے ہیں۔\"",
+                vt_btn_open: "VirusTotal اسکینر کھولیں",
+                vt_btn_copy: "اسکین کے لیے لنک کاپی کریں",
+                ss_badge: "ایپ انٹرفیس کا جائزہ",
+                ss_title: "ایپ کے اندرونی اسکرین شاٹس",
+                ss_desc: "آنکھوں کو سکون دینے والا ڈیزائن، آف لائن تفسیر، حفظ ٹریکر اور کثیر لسانی سیٹنگز دیکھیں۔ بڑا دیکھنے کے لیے کسی بھی اسکرین پر کلک کریں۔",
+                sc1_title: "ہوم اور روزانہ کا ہدف",
+                sc1_sub: "تلاوت جاری رکھیں اور اسٹریک",
+                sc2_title: "تلاوت اور تفسیر",
+                sc2_sub: "ترجمہ، آڈیو اور میموری ٹیسٹ",
+                sc3_title: "حفظ ٹریکر",
+                sc3_sub: "تمام 6,236 آیات کا ریکارڈ",
+                sc4_title: "زبانیں اور تھیم موڈ",
+                sc4_sub: "اردو، بنگالی، عربی، انگریزی اور ڈارک موڈ",
+                sc5_title: "ڈویلپر پروفائل",
+                sc5_sub: "Rasel Private Ltd (بنگلہ دیش)",
+                guide_badge: "مرحلہ وار رہنمائی",
+                guide_title: "ڈاؤن لوڈ اور استعمال کرنے کا طریقہ",
+                guide_desc: "اپنے موبائل میں ایپ انسٹال کرنے کے لیے ان 4 آسان مراحل پر عمل کریں۔",
+                step1_title: "GitHub سے APK ڈاؤن لوڈ کریں",
+                step1_desc: "اوپر دیے گئے ڈاؤن لوڈ بٹن پر کلک کر کے ہمارے آفیشل GitHub ریلیز صفحے (github.com/RussellPrivateLTD/Al-Quran-global/releases) سے تازہ ترین .apk فائل ڈاؤن لوڈ کریں۔",
+                step2_title: "VirusTotal سے اسکین کریں (اختیاری)",
+                step2_desc: "کسی بھی ایپ پر شک ہو تو اسے VirusTotal.com سے اسکین کر سکتے ہیں۔ شک ہونے پر ہماری قرآن شریف ایپ کو بھی اسکین کر سکتے ہیں۔",
+                step3_title: "اینڈرائیڈ فون میں انسٹال کریں",
+                step3_desc: "ڈاؤن لوڈ شدہ فائل پر ٹیپ کریں اور انسٹالیشن مکمل کرنے کے لیے \"Install from Unknown Sources\" کی اجازت دیں۔",
+                step4_title: "آف لائن پڑھیں اور تلاوت ڈاؤن لوڈ کریں",
+                step4_desc: "Settings میں جا کر اپنی پسندیدہ زبان منتخب کریں۔ کسی بھی وقت آف لائن قرآن اور تفسیر پڑھیں اور ضرورت پڑنے پر انٹرنیٹ سے تلاوت ڈاؤن لوڈ کریں۔",
+                pp_title: "پرائیویسی پالیسی (Privacy Policy)",
+                pp_intro: "تاریخ نفاذ: 2026 • تیار کردہ: Rasel Private Ltd (بنگلہ دیش)۔ آپ کی رازداری ہمارے لیے مقدس ہے۔",
+                pp_1_title: "1. کوئی ذاتی ڈیٹا اکٹھا نہیں کیا جاتا",
+                pp_1_desc: "اس ایپ کے لیے کسی اکاؤنٹ، لاگ ان، فون نمبر یا ای میل کی ضرورت نہیں ہے۔ ہم صارفین کی کوئی ذاتی معلومات اکٹھی نہیں کرتے۔",
+                pp_2_title: "2. 100% اشتہارات اور ٹریکنگ سے پاک",
+                pp_2_desc: "اس ایپ میں کوئی اشتہارات یا تھرڈ پارٹی ٹریکنگ شامل نہیں ہے، تاکہ تلاوت کے دوران کوئی خلل نہ پڑے۔",
+                pp_3_title: "3. آف لائن اسٹوریج اور انٹرنیٹ کا استعمال",
+                pp_3_desc: "آپ کے بک مارکس اور حفظ کا تمام ریکارڈ صرف آپ کے اپنے فون میں محفوظ رہتا ہے۔ انٹرنیٹ صرف اس وقت استعمال ہوتا ہے جب آپ تلاوت آڈیو ڈاؤن لوڈ کرتے ہیں۔",
+                pp_4_title: "4. رابطہ اور ریپوزٹری",
+                pp_4_desc: "کسی بھی سوال کے لیے ہمارے آفیشل GitHub صفحے پر جائیں: github.com/RussellPrivateLTD/Al-Quran-global۔",
+                footer_desc: "Rasel Private Ltd بنگلہ دیش سے دنیا بھر کی امت مسلمہ کے لیے 100% اشتہارات سے پاک اور آف لائن اسلامی سافٹ ویئر تیار کرتا ہے—صرف اللہ کی رضا اور مغفرت کی امید میں۔",
+                footer_btn_gh: "GitHub سے ڈاؤن لوڈ کریں",
+                footer_btn_vt: "VirusTotal پر اسکین کریں",
+                toast_copied: "لنک کاپی ہو گیا!"
+            }
+        };
+
+        let currentLang = 'en';
+
+        // Change Page Language Dynamically
+        function changeLanguage(lang) {
+            currentLang = lang;
+            const dict = translations[lang] || translations.en;
+            
+            document.documentElement.lang = lang;
+            document.documentElement.dir = dict.dir;
+
+            document.querySelectorAll('[data-i18n]').forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (dict[key]) {
+                    el.textContent = dict[key];
+                }
+            });
+        }
+
+        // Copy to clipboard using execCommand fallback
+        function copyLink(elementId) {
+            const textToCopy = document.getElementById(elementId).innerText;
+            const tempInput = document.createElement('textarea');
+            tempInput.value = textToCopy;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                const msg = (translations[currentLang] && translations[currentLang].toast_copied) || "Link copied to clipboard!";
+                showToast(msg);
+            } catch (err) {
+                showToast('Please copy the link manually.');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        // Custom Toast Notification
+        let toastTimeout;
+        function showToast(message) {
+            const toast = document.getElementById('toastBox');
+            const toastMsg = document.getElementById('toastMessage');
+            toastMsg.innerText = message;
+            toast.classList.remove('translate-y-24', 'opacity-0');
+            
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('translate-y-24', 'opacity-0');
+            }, 3500);
+        }
+
+        // Modal Data matching the 5 uploaded screenshots
+        const screenDetails = [
+            {
+                badge: "Screenshot 1 / 5",
+                title: "Home Screen & Daily Reading Goal",
+                desc: "Resume right from your last read Ayah, track daily reading streaks, and quickly search or bookmark any of the 114 Surahs offline.",
+                html: `
+                    <div class="space-y-3">
+                        <div class="bg-emeraldDeep text-white p-4 rounded-2xl">
+                            <span class="text-xs bg-white/15 px-2.5 py-1 rounded-full text-goldAccent">100% Offline Text & Tafsir</span>
+                            <h4 class="font-bold text-lg mt-2">Assalamu Alaikum — Al-Quran Sharif</h4>
+                            <p class="text-xs text-stone-200 mb-3">Read, Listen, Reflect & Memorize</p>
+                            <div class="bg-black/25 p-3 rounded-xl flex justify-between items-center">
+                                <div><span class="text-[11px] text-goldAccent block">Continue Reading</span><strong class="text-sm">Al-Faatiha • Ayah 1</strong></div>
+                                <span class="bg-goldAccent text-emeraldDeep text-xs font-bold px-3 py-1.5 rounded-lg">▶ Resume</span>
+                            </div>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-stone-200 flex justify-between items-center">
+                            <div><strong class="text-sm block">Daily Reading Goal</strong><span class="text-xs text-stone-500">1 / 20 Ayahs today</span></div>
+                            <span class="bg-goldSoft text-amber-900 text-xs font-bold px-3 py-1 rounded-full">🔥 1-day streak</span>
+                        </div>
+                    </div>`
+            },
+            {
+                badge: "Screenshot 2 / 5",
+                title: "Surah Reading, Translation, Tafsir & Memory Test",
+                desc: "Read in Recitation Only mode or with Translation & expandable Tafsir commentary, play Tilawat audio, and test your memorization.",
+                html: `
+                    <div class="space-y-3">
+                        <div class="flex justify-between items-center border-b border-stone-200 pb-2">
+                            <div><strong class="text-base">Al-Faatiha</strong><span class="block text-xs text-stone-500">The Opening • 7 Ayahs</span></div>
+                            <span class="font-arabic text-xl text-emeraldDeep font-bold">سُورَةُ الْفَاتِحَةِ</span>
+                        </div>
+                        <div class="flex gap-2 text-xs">
+                            <span class="bg-goldSoft text-amber-950 font-semibold px-3 py-1 rounded-lg">With Translation & Tafsir</span>
+                            <span class="bg-white border border-stone-300 px-3 py-1 rounded-lg">👁 Memory Test</span>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-stone-200 space-y-2.5">
+                            <div class="flex justify-between"><span class="bg-emerald-100 text-emeraldDeep text-xs font-bold px-2 py-0.5 rounded">1:1</span><span class="text-xs text-emeraldDeep font-semibold">▶ Listen</span></div>
+                            <p class="font-arabic text-right text-2xl text-stone-900 leading-loose">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ﴿١﴾</p>
+                            <p class="text-xs text-stone-700">In the name of Allah, the Entirely Merciful, the Especially Merciful.</p>
+                            <div class="bg-stone-100 text-xs text-stone-700 p-2 rounded-lg font-medium">Tafsir (Commentary) • Read Tafsir ⌄</div>
+                        </div>
+                    </div>`
+            },
+            {
+                badge: "Screenshot 3 / 5",
+                title: "Hifz Memorization Tracker",
+                desc: "Track your memorization progress across all 6,236 Ayahs and 114 Surahs, filter by Juz Amma, and practice recall with hidden verses.",
+                html: `
+                    <div class="space-y-3">
+                        <div class="bg-emerald-100 p-4 rounded-2xl flex justify-between text-emeraldDeep">
+                            <div><span class="text-2xl font-bold block">0</span><span class="text-xs">Ayahs Memorized / 6236</span></div>
+                            <div class="text-right"><span class="text-2xl font-bold block">0</span><span class="text-xs">Surahs Done / 114</span></div>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-stone-200 space-y-2.5">
+                            <div class="flex justify-between items-center">
+                                <div><strong class="text-sm block">78. An-Naba</strong><span class="text-xs text-stone-500">0 / 40 Memorized</span></div>
+                                <span class="font-arabic text-base text-emeraldDeep font-bold">سُورَةُ النَّبَإِ</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <span class="bg-emeraldDeep text-white text-xs px-3 py-1.5 rounded-lg font-medium"><i class="fa-solid fa-eye-slash mr-1"></i> Practice</span>
+                                <span class="border border-stone-300 text-xs px-3 py-1.5 rounded-lg font-medium">Track Ayahs</span>
+                            </div>
+                        </div>
+                    </div>`
+            },
+            {
+                badge: "Screenshot 4 / 5",
+                title: "Multi-Language & Theme Settings",
+                desc: "Switch effortlessly between English, Bengali, Arabic, and Urdu, and choose System, Light, or Dark mode for comfortable reading day and night.",
+                html: `
+                    <div class="space-y-3">
+                        <div class="bg-white p-3.5 rounded-xl border border-stone-200 space-y-2 text-sm">
+                            <strong class="block text-stone-900">App & Translation Language</strong>
+                            <div class="text-emeraldDeep font-bold">◉ English (English)</div>
+                            <div class="text-stone-700">○ বাংলা (Bengali)</div>
+                            <div class="text-stone-700">○ العربية (Arabic)</div>
+                            <div class="text-stone-700">○ اردو (Urdu)</div>
+                        </div>
+                        <div class="bg-white p-3.5 rounded-xl border border-stone-200">
+                            <strong class="text-sm block mb-2">Theme & Dark Mode</strong>
+                            <div class="grid grid-cols-3 gap-2 text-xs text-center font-semibold">
+                                <span class="border border-stone-200 py-1.5 rounded-lg">System</span>
+                                <span class="bg-goldSoft text-amber-950 py-1.5 rounded-lg">☀ Light</span>
+                                <span class="border border-stone-200 py-1.5 rounded-lg">🌙 Dark</span>
+                            </div>
+                        </div>
+                    </div>`
+            },
+            {
+                badge: "Screenshot 5 / 5",
+                title: "Developer Profile — Rasel Private Ltd",
+                desc: "Crafted in Bangladesh by Rasel Private Ltd as a 100% ad-free, offline-capable Islamic software for the global Ummah.",
+                html: `
+                    <div class="bg-emeraldDeep text-white p-5 rounded-2xl space-y-3">
+                        <span class="text-xs bg-white/15 text-goldAccent px-2.5 py-1 rounded-full">Developer Profile</span>
+                        <div>
+                            <h4 class="font-bold text-lg">Rasel Private Ltd</h4>
+                            <p class="text-xs text-goldAccent">📍 Location: Bangladesh</p>
+                        </div>
+                        <p class="text-xs text-stone-200 leading-relaxed">
+                            "This Al-Quran Sharif application is crafted to make reading, listening to melodious recitation, studying authentic Tafsir, setting daily reading goals, and memorizing the Holy Quran (Hifz) completely accessible offline—free from distractions."
+                        </p>
+                        <div class="text-xs text-stone-300 border-t border-white/15 pt-2">Version 1.0 • Offline Edition</div>
+                    </div>`
+            }
+        ];
+
+        let currentModalIndex = 0;
+
+        function openModal(index) {
+            currentModalIndex = index;
+            renderModal();
+            document.getElementById('screenModal').classList.remove('hidden');
+        }
+
+        function renderModal() {
+            const item = screenDetails[currentModalIndex];
+            document.getElementById('modalBadge').innerText = item.badge;
+            document.getElementById('modalTitle').innerText = item.title;
+            document.getElementById('modalDesc').innerText = item.desc;
+            document.getElementById('modalPreviewBox').innerHTML = item.html;
+            document.getElementById('modalCounter').innerText = `${currentModalIndex + 1} / ${screenDetails.length}`;
+        }
+
+        function nextModal() {
+            currentModalIndex = (currentModalIndex + 1) % screenDetails.length;
+            renderModal();
+        }
+
+        function prevModal() {
+            currentModalIndex = (currentModalIndex - 1 + screenDetails.length) % screenDetails.length;
+            renderModal();
+        }
+
+        function forceCloseModal() {
+            document.getElementById('screenModal').classList.add('hidden');
+        }
+
+        function closeModal(event) {
+            if (event.target.id === 'screenModal') {
+                forceCloseModal();
+            }
+        }
+    </script>
+</body>
+</html>
+```
